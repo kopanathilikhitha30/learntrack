@@ -1,6 +1,6 @@
 # Design Notes
 
-## Why ArrayList Instead of Array?
+# Why ArrayList Instead of Array?
 
 A plain array (`Student[] students = new Student[10];`) requires you to decide its
 size up front. In a console application where an admin can add an unknown number of
@@ -56,7 +56,7 @@ This gave us:
   firstName, lastName, email)` to initialize the inherited fields, rather than
   re-implementing that logic.
 
-## Package Structure Rationale
+# Package Structure Rationale
 
 The codebase is split into `entity`, `service`, `ui`, `exception`, and `util`
 packages to keep concerns separated:
