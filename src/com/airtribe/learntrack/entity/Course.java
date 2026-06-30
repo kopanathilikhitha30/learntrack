@@ -1,8 +1,6 @@
 package com.airtribe.learntrack.entity;
 
-/**
- * Represents a course offered by LearnTrack.
- */
+// Represents a course offered by LearnTrack.
 public class Course {
 
     private int id;
@@ -67,7 +65,7 @@ public class Course {
     public String toString() {
         return "Course{id=" + id
                 + ", name='" + courseName + "'"
-                + ", duration=" + durationInWeeks + " weeks"
+                + ", duration= " + durationInWeeks + " weeks"
                 + ", active=" + active + "}";
     }
 }
